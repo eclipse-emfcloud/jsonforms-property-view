@@ -12,7 +12,7 @@ import '../../src/browser/style/jsonforms-property-view.css';
 
 import { ContainerModule } from '@theia/core/shared/inversify';
 
-import { JsonFormsPropertyViewWidget } from './widget';
+import { JsonFormsPropertyViewWidget } from './widget.js';
 
 export default new ContainerModule(bind => {
     bind(JsonFormsPropertyViewWidget).toSelf();

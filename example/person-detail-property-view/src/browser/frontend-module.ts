@@ -12,8 +12,8 @@ import { PropertyDataService } from '@theia/property-view/lib/browser/property-d
 import { PropertyViewWidgetProvider } from '@theia/property-view/lib/browser/property-view-widget-provider';
 import { ContainerModule } from '@theia/core/shared/inversify';
 
-import { JsonFormsResourcePropertyDataService } from './property-data-service';
-import { ResourcePropertyViewWidgetProvider } from './widget-provider';
+import { JsonFormsResourcePropertyDataService } from './property-data-service.js';
+import { ResourcePropertyViewWidgetProvider } from './widget-provider.js';
 
 export default new ContainerModule(bind => {
     bind(PropertyDataService).to(JsonFormsResourcePropertyDataService).inSingletonScope();

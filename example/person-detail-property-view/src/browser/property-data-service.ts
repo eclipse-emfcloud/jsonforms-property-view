@@ -14,10 +14,10 @@ import { LabelProvider, Navigatable } from '@theia/core/lib/browser';
 import { FileService } from '@theia/filesystem/lib/browser/file-service';
 import { inject, injectable } from '@theia/core/shared/inversify';
 
-import janePerson = require('./resources/Jane.person.json');
-import johnPerson = require('./resources/John.person.json');
-import typeSchema = require('./resources/typeschema.json');
-import uiSchema = require('./resources/uischema.json');
+import janePerson from './resources/Jane.person.json' with { type: 'json' };
+import johnPerson from './resources/John.person.json' with { type: 'json' };
+import typeSchema from './resources/typeschema.json' with { type: 'json' };
+import uiSchema from './resources/uischema.json' with { type: 'json' };
 
 @injectable()
 export class JsonFormsResourcePropertyDataService implements JsonFormsPropertyDataService {

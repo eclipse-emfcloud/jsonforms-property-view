@@ -9,6 +9,6 @@
  * SPDX-License-Identifier: EPL-2.0 OR MIT
  ********************************************************************************/
 
-export * from './browser/property-data-service';
-export * from './browser/widget';
-export * from './browser/widget-provider';
+export * from './browser/property-data-service.js';
+export * from './browser/widget.js';
+export * from './browser/widget-provider.js';

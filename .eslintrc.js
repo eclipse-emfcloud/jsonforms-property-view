@@ -12,6 +12,8 @@ module.exports = {
         {
             files: ['*.ts', '*.tsx'],
             rules: {
+                // TypeScript already validates module resolution, including the `.js` extensions required by ESM imports
+                'import/no-unresolved': 'off',
                 // eslint-plugin-header
                 'header/header': [
                     2,

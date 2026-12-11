@@ -10,10 +10,9 @@
     "noImplicitReturns": true,
     "strictNullChecks": true,
     "experimentalDecorators": true,
-    "emitDecoratorMetadata": true,
-    "downlevelIteration": true,
-    "module": "commonjs",
-    "moduleResolution": "node",
+    "emitDecoratorMetadata": false,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
     "target": "ES2017",
     "jsx": "react",
     "lib": [

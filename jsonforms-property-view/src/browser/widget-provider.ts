@@ -11,8 +11,8 @@
 import { DefaultPropertyViewWidgetProvider } from '@theia/property-view/lib/browser/property-view-widget-provider';
 import { inject, injectable } from '@theia/core/shared/inversify';
 
-import { JsonFormsPropertyDataService } from './property-data-service';
-import { JsonFormsPropertyViewWidget } from './widget';
+import { JsonFormsPropertyDataService } from './property-data-service.js';
+import { JsonFormsPropertyViewWidget } from './widget.js';
 
 @injectable()
 export abstract class JsonFormsPropertyViewWidgetProvider extends DefaultPropertyViewWidgetProvider {

@@ -4,6 +4,7 @@
   "version": "0.7.0",
   "description": "JsonForms person details example property view",
   "license": "(EPL-2.0 OR MIT)",
+  "type": "module",
   "keywords": [
     "theia-extension",
     "jsonforms",

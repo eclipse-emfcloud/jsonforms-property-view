@@ -15,10 +15,10 @@ import { Emitter, Event } from '@theia/core';
 import { BaseWidget, Message } from '@theia/core/lib/browser';
 import { PropertyViewContentWidget } from '@theia/property-view/lib/browser/property-view-content-widget';
 import { injectable, postConstruct } from '@theia/core/shared/inversify';
-import * as React from 'react';
-import { createRoot, Root } from 'react-dom/client';
+import * as React from '@theia/core/shared/react';
+import { createRoot, Root } from '@theia/core/shared/react-dom/client';
 
-import { JsonFormsPropertyDataService } from './property-data-service';
+import { JsonFormsPropertyDataService } from './property-data-service.js';
 
 @injectable()
 export class JsonFormsPropertyViewWidget extends BaseWidget implements PropertyViewContentWidget {
