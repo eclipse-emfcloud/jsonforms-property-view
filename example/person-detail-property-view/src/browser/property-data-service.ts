@@ -12,7 +12,7 @@ import { JsonFormsPropertyDataService } from '@eclipse-emfcloud/jsonforms-proper
 import { JsonSchema, UISchemaElement } from '@jsonforms/core';
 import { LabelProvider, Navigatable } from '@theia/core/lib/browser';
 import { FileService } from '@theia/filesystem/lib/browser/file-service';
-import { inject, injectable } from 'inversify';
+import { inject, injectable } from '@theia/core/shared/inversify';
 
 import janePerson = require('./resources/Jane.person.json');
 import johnPerson = require('./resources/John.person.json');

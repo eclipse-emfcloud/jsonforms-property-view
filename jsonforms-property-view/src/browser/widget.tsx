@@ -14,7 +14,7 @@ import { JsonFormsStyleContext, StyleContext, vanillaCells, vanillaRenderers, va
 import { Emitter, Event } from '@theia/core';
 import { BaseWidget, Message } from '@theia/core/lib/browser';
 import { PropertyViewContentWidget } from '@theia/property-view/lib/browser/property-view-content-widget';
-import { injectable, postConstruct } from 'inversify';
+import { injectable, postConstruct } from '@theia/core/shared/inversify';
 import * as React from 'react';
 import { createRoot, Root } from 'react-dom/client';
 

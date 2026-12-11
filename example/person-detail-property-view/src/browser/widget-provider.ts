@@ -10,7 +10,7 @@
  ********************************************************************************/
 import { JsonFormsPropertyViewWidgetProvider } from '@eclipse-emfcloud/jsonforms-property-view';
 import { Navigatable } from '@theia/core/lib/browser';
-import { injectable } from 'inversify';
+import { injectable } from '@theia/core/shared/inversify';
 
 @injectable()
 export class ResourcePropertyViewWidgetProvider extends JsonFormsPropertyViewWidgetProvider {

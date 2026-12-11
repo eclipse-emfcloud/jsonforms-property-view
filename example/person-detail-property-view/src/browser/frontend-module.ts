@@ -10,7 +10,7 @@
  ********************************************************************************/
 import { PropertyDataService } from '@theia/property-view/lib/browser/property-data-service';
 import { PropertyViewWidgetProvider } from '@theia/property-view/lib/browser/property-view-widget-provider';
-import { ContainerModule } from 'inversify';
+import { ContainerModule } from '@theia/core/shared/inversify';
 
 import { JsonFormsResourcePropertyDataService } from './property-data-service';
 import { ResourcePropertyViewWidgetProvider } from './widget-provider';

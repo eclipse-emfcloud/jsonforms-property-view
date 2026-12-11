@@ -10,7 +10,7 @@
  ********************************************************************************/
 import '../../src/browser/style/jsonforms-property-view.css';
 
-import { ContainerModule } from 'inversify';
+import { ContainerModule } from '@theia/core/shared/inversify';
 
 import { JsonFormsPropertyViewWidget } from './widget';
 
